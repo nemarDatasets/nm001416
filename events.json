@@ -1,0 +1,82 @@
+{
+  "trial_type": {
+    "Description": "Auditory gap-detection task event category parsed from BrainVision marker codes",
+    "Levels": {
+      "fm_stimulus": "Onset of 20 s 2 Hz frequency-modulated complex auditory stimulus (markers S13-S85)",
+      "silent_gap": "Presentation of threshold-level silent gap within the FM carrier (marker S250)",
+      "button_response": "Participant button-press response on Cedrus RB-740 pad (marker S150)",
+      "stimulus_other": "Auxiliary hardware trigger marker"
+    },
+    "LongName": "Event category"
+  },
+  "value": {
+    "Description": "Normalized BrainVision hardware trigger marker string (e.g. S85, S250, S150)",
+    "LongName": "Event marker value",
+    "Levels": {
+      "S13": "fm_stimulus",
+      "S14": "fm_stimulus",
+      "S15": "fm_stimulus",
+      "S23": "fm_stimulus",
+      "S24": "fm_stimulus",
+      "S25": "fm_stimulus",
+      "S28": "stimulus_other",
+      "S29": "stimulus_other",
+      "S33": "fm_stimulus",
+      "S34": "fm_stimulus",
+      "S35": "fm_stimulus",
+      "S37": "stimulus_other",
+      "S38": "stimulus_other",
+      "S39": "stimulus_other",
+      "S43": "fm_stimulus",
+      "S44": "fm_stimulus",
+      "S45": "fm_stimulus",
+      "S47": "stimulus_other",
+      "S53": "fm_stimulus",
+      "S54": "fm_stimulus",
+      "S55": "fm_stimulus",
+      "S63": "fm_stimulus",
+      "S64": "fm_stimulus",
+      "S65": "fm_stimulus",
+      "S68": "stimulus_other",
+      "S69": "stimulus_other",
+      "S73": "fm_stimulus",
+      "S74": "fm_stimulus",
+      "S75": "fm_stimulus",
+      "S78": "stimulus_other",
+      "S79": "stimulus_other",
+      "S83": "fm_stimulus",
+      "S84": "fm_stimulus",
+      "S85": "fm_stimulus",
+      "S87": "stimulus_other",
+      "S150": "button_response",
+      "S158": "stimulus_other",
+      "S159": "stimulus_other",
+      "S183": "stimulus_other",
+      "S191": "stimulus_other",
+      "S214": "stimulus_other",
+      "S223": "stimulus_other",
+      "S250": "silent_gap",
+      "S254": "stimulus_other"
+    }
+  },
+  "fm_start_phase_bin": {
+    "Description": "Starting phase index (1-8, corresponding to 0 through 7*pi/4 in pi/4 steps) encoded in the first digit of two-digit FM stimulus markers"
+  },
+  "num_gaps": {
+    "Description": "Number of silent gaps (3, 4, or 5) embedded in the 20 s FM stimulus encoded in the second digit of two-digit FM stimulus markers"
+  },
+  "duration": {
+    "LongName": "Event duration",
+    "Description": "Duration of the event (measured from onset) in seconds. Must be zero, positive, or n/a if unavailable. A zero value indicates an impulse event.",
+    "Units": "s"
+  },
+  "onset": {
+    "LongName": "Event onset",
+    "Description": "Onset (in seconds) of the event, measured from the beginning of the acquisition of the first data point stored in the corresponding recording file. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
+  },
+  "sample": {
+    "LongName": "Event sample",
+    "Description": "Onset of the event according to the sampling scheme of the recorded modality: the sample index in the recording file the events.tsv accompanies, the first sample being 0."
+  }
+}

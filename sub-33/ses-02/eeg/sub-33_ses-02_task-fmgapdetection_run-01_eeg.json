@@ -1,0 +1,27 @@
+{
+  "TaskName": "fmgapdetection",
+  "TaskDescription": "Auditory gap-detection vigilance task during 20 s 2 Hz frequency-modulated (FM) complex tones (center frequency 1000-1400 Hz, 67% depth, 3-5 silent gaps per 20 s stimulus across 18 FM phase bins) recorded across two separate EEG sessions to evaluate test-retest reliability of neural entrainment.",
+  "Instructions": "Detect brief silent gaps embedded in ongoing 20 s frequency-modulated sounds by pressing the response pad button as quickly as possible.",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50.0,
+  "EEGReference": "FCz",
+  "EEGGround": "AFz",
+  "EEGPlacementScheme": "10-10",
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 0,
+  "TriggerChannelCount": 1,
+  "Manufacturer": "Brain Products",
+  "ManufacturersModelName": "BrainAmp DC + actiCAP 64ch Standard-2",
+  "CapManufacturer": "Brain Products",
+  "CapManufacturersModelName": "actiCAP 64ch Standard-2",
+  "InstitutionName": "Max Planck Institute for Empirical Aesthetics",
+  "HardwareFilters": {
+    "HardwareBandpass": {
+      "LowCutoffHz": 0.016,
+      "HighCutoffHz": 1000.0
+    }
+  },
+  "SoftwareFilters": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 5410.44
+}

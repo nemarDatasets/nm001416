@@ -1,0 +1,15 @@
+{
+  "species": {
+    "Description": "Binomial species name of participant"
+  },
+  "sex": {
+    "Description": "Participant biological sex (not released per-individual upstream; cohort 21 female, 17 male)"
+  },
+  "age": {
+    "Description": "Participant age in years (not released per-individual upstream; cohort mean 26.03, SD 4.6 years)",
+    "Units": "years"
+  },
+  "handedness": {
+    "Description": "Participant handedness (not released per-individual upstream; cohort 34 right-handed, 4 left-handed)"
+  }
+}
