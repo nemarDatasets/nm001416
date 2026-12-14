@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-11T13:02:30+00:00",
   "dataset_id": "edmond_hkhz5v",
-  "dataset_title": "Reliability of Neural Entrainment in the Human Auditory System (Raw EEG)",
+  "dataset_title": "reliability of neural entrainment",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",

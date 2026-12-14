@@ -1,17 +1,14 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Reliability of Neural Entrainment in the Human Auditory System (Raw EEG)",
-  "description": "Raw 64-channel EEG with a hardware stimulus-trigger channel, recorded at 1000 Hz from 38 healthy adults across two test-retest sessions. Participants performed an auditory gap-detection vigilance task on 20 s, 2 Hz frequency-modulated complex sounds. The dataset supports assessment of the reliability of neural entrainment in the human auditory system.",
+  "title": "reliability of neural entrainment",
+  "description": "Raw EEG recordings for the auditory-system neural entrainment study. Raw 64-channel EEG with a hardware stimulus-trigger channel, recorded at 1000 Hz from 38 healthy adults across two test-retest sessions. Participants performed an auditory gap-detection vigilance task on 20 s, 2 Hz frequency-modulated complex sounds. The dataset supports assessment of the reliability of neural entrainment in the human auditory system.",
   "methods_description": "EEG was recorded with a Brain Products actiCAP 64-channel active electrode system and BrainAmp DC amplifiers at 1000 Hz (online reference FCz, ground AFz). A StimTrack sound-card channel captured stimulus triggers. Participants completed two sessions separated by 2-42 days. Event markers encode FM stimulus onset, silent gap presentation, and button responses.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
     "Cabral-Calderin, Yuranny": {
       "orcid": "0000-0002-5497-9360"
-    },
-    "Henry, Molly J.": {
-      "orcid": "0000-0002-2284-8884"
     }
   },
   "keywords": [

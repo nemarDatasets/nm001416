@@ -1,12 +1,11 @@
 {
-  "Name": "Reliability of Neural Entrainment in the Human Auditory System (Raw EEG)",
+  "Name": "reliability of neural entrainment",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "Authors": [
-    "Cabral-Calderin, Yuranny",
-    "Henry, Molly J."
+    "Cabral-Calderin, Yuranny"
   ],
   "EthicsApprovals": [
     "Written informed consent was obtained from all participants. The procedure was approved by the Ethics Council of the Max Planck Society and in accordance with the Declaration of Helsinki."

@@ -1,8 +1,10 @@
-# Reliability of Neural Entrainment in the Human Auditory System (Raw EEG)
+# reliability of neural entrainment
+
+Raw EEG recordings for the auditory-system neural entrainment study.
 
 ## Overview
 
-Raw continuous 64-channel scalp electroencephalography (`EEG`) plus 1 hardware stimulus-trigger channel (`StimTrack`, `65` channels total at `1000 Hz`) from **38 healthy adult participants** (`77` BrainVision recordings across two test-retest sessions, `ses-01` and `ses-02`, totaling **`118.92` header-measured hours**) performing an auditory gap-detection vigilance task on 20 s 2 Hz frequency-modulated (`FM`) complex sounds, organized into BIDS-EEG (`DatasetType = "raw"`) from Edmond (Max Planck Digital Library) deposit `"reliability of neural entrainment"` (`doi:10.17617/3.hkhz5v`, version `1.0`, `CC-BY-4.0`; Cabral-Calderin & Henry, 2021, *Journal of Neuroscience*, `doi:10.1523/JNEUROSCI.0514-21.2021`).
+Raw continuous 64-channel scalp electroencephalography (`EEG`) plus 1 hardware stimulus-trigger channel (`StimTrack`, `65` channels total at `1000 Hz`) from **38 healthy adult participants** (`77` BrainVision recordings across two test-retest sessions, `ses-01` and `ses-02`, totaling **`118.92` header-measured hours**) performing an auditory gap-detection vigilance task on 20 s 2 Hz frequency-modulated (`FM`) complex sounds, organized into BIDS-EEG (`DatasetType = "raw"`) from Edmond (Max Planck Digital Library) deposit `"reliability of neural entrainment"` (`doi:10.17617/3.hkhz5v`, version `1.0`, `CC-BY-4.0`; Cabral-Calderin & Henry, 2022, *Journal of Neuroscience*, `doi:10.1523/JNEUROSCI.0514-21.2021`).
 
 ## Experimental Design and Recording Details
 
@@ -18,7 +20,7 @@ Raw continuous 64-channel scalp electroencephalography (`EEG`) plus 1 hardware s
 ## Ethics and Source Attribution
 
 - **Upstream Dataset Citation**: Cabral-Calderin, Yuranny (2021). *reliability of neural entrainment* (version `1.0`). Edmond — the Open Research Data Repository of the Max Planck Society. https://doi.org/10.17617/3.hkhz5v (`CC-BY-4.0`).
-- **Companion Publication**: Cabral-Calderin, Y., & Henry, M. J. (2021). Reliability of Neural Entrainment in the Human Auditory System. *Journal of Neuroscience*, 41(9), 1962-1978. https://doi.org/10.1523/JNEUROSCI.0514-21.2021
+- **Companion Publication**: Cabral-Calderin, Y., & Henry, M. J. (2022). Reliability of Neural Entrainment in the Human Auditory System. *Journal of Neuroscience*, 42(5), 894-908. https://doi.org/10.1523/JNEUROSCI.0514-21.2021
 - **Ethics**: "Written informed consent was obtained from all participants. The procedure was approved by the Ethics Council of the Max Planck Society and in accordance with the Declaration of Helsinki." (`doi:10.1523/JNEUROSCI.0514-21.2021`)
 
 ## Derivatives

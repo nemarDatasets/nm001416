@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Reliability of Neural Entrainment in the Human Auditory System (Raw EEG)`.
+Automated signal quality and feasibility summary for `reliability of neural entrainment`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG
