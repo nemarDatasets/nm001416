@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "reliability of neural entrainment",
-  "description": "Raw 64-channel scalp EEG recordings from 38 healthy adults collected across two test-retest sessions while they performed an auditory gap-detection vigilance task with 20 s, 2 Hz frequency-modulated complex sounds. The dataset supports assessment of the reliability of neural entrainment in the human auditory system. It is organized in BIDS-EEG format and includes a hardware stimulus-trigger channel and decoded event markers.",
-  "methods_description": "EEG was recorded with a Brain Products actiCAP 64-channel active electrode system and BrainAmp DC amplifiers at 1000 Hz (passband 0.016-1000 Hz, online reference FCz, ground AFz), plus a StimTrack sound-card trigger channel. Participants completed two sessions separated by 2-42 days. They detected silent gaps in 20 s 2 Hz FM sounds and responded with a Cedrus RB-740 button box.",
+  "description": "Raw 64-channel scalp EEG recordings, plus a hardware stimulus-trigger channel, from 38 healthy adults performing an auditory gap-detection vigilance task. Stimuli were 20 s, 2 Hz frequency-modulated complex sounds. Each participant was recorded in two test-retest sessions, which supports assessing the reliability of neural entrainment in the human auditory system.",
+  "methods_description": "EEG was recorded with a Brain Products actiCAP 64-channel active electrode system and BrainAmp DC amplifiers at 1000 Hz (passband 0.016-1000 Hz, online reference FCz, ground AFz). A sound-card StimTrack channel captured stimulus triggers. Participants detected silent gaps in 20 s, 2 Hz FM sounds and responded with a Cedrus RB-740 button box. The two sessions were separated by 2-42 days.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,12 +29,6 @@
     },
     {
       "term": "frequency modulation"
-    },
-    {
-      "term": "auditory perception"
-    },
-    {
-      "term": "vigilance"
     }
   ],
   "related_identifiers": [
@@ -46,7 +40,7 @@
     {
       "identifier": "10.1523/JNEUROSCI.0514-21.2021",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001416",
@@ -77,5 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "2a503fa4ef5ba76f67300cb4e5466be64d065f761d7d7c8cd60df935f5d48f44"
+  "source_hash": "259881be5a5dde285b840fd2c843b5ec447f623994a18068a10d9a5484d13dd6"
 }
