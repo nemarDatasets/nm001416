@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "reliability of neural entrainment",
-  "description": "Raw EEG recordings for the auditory-system neural entrainment study. Raw 64-channel EEG with a hardware stimulus-trigger channel, recorded at 1000 Hz from 38 healthy adults across two test-retest sessions. Participants performed an auditory gap-detection vigilance task on 20 s, 2 Hz frequency-modulated complex sounds. The dataset supports assessment of the reliability of neural entrainment in the human auditory system.",
-  "methods_description": "EEG was recorded with a Brain Products actiCAP 64-channel active electrode system and BrainAmp DC amplifiers at 1000 Hz (online reference FCz, ground AFz). A StimTrack sound-card channel captured stimulus triggers. Participants completed two sessions separated by 2-42 days. Event markers encode FM stimulus onset, silent gap presentation, and button responses.",
+  "description": "Raw 64-channel scalp EEG recordings from 38 healthy adults collected across two test-retest sessions while they performed an auditory gap-detection vigilance task with 20 s, 2 Hz frequency-modulated complex sounds. The dataset supports assessment of the reliability of neural entrainment in the human auditory system. It is organized in BIDS-EEG format and includes a hardware stimulus-trigger channel and decoded event markers.",
+  "methods_description": "EEG was recorded with a Brain Products actiCAP 64-channel active electrode system and BrainAmp DC amplifiers at 1000 Hz (passband 0.016-1000 Hz, online reference FCz, ground AFz), plus a StimTrack sound-card trigger channel. Participants completed two sessions separated by 2-42 days. They detected silent gaps in 20 s 2 Hz FM sounds and responded with a Cedrus RB-740 button box.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,7 +19,7 @@
       "term": "neural entrainment"
     },
     {
-      "term": "auditory perception"
+      "term": "auditory system"
     },
     {
       "term": "test-retest reliability"
@@ -29,6 +29,12 @@
     },
     {
       "term": "frequency modulation"
+    },
+    {
+      "term": "auditory perception"
+    },
+    {
+      "term": "vigilance"
     }
   ],
   "related_identifiers": [
@@ -40,7 +46,7 @@
     {
       "identifier": "10.1523/JNEUROSCI.0514-21.2021",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001416",
@@ -68,7 +74,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "0155cbe5d674b59a55b570ea550ecedcd4751a4392dd91afbebcbaa3c306921f"
+  "source_hash": "2a503fa4ef5ba76f67300cb4e5466be64d065f761d7d7c8cd60df935f5d48f44"
 }
